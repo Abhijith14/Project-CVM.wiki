@@ -5,3 +5,5 @@
 ![CV-Mediapipe-3-1](https://user-images.githubusercontent.com/53612189/173199124-32e5ce7e-66d6-411a-aec7-b8862e9fbf3a.png)
 
 ![CV-Mediapipe-4-1](https://user-images.githubusercontent.com/53612189/173199159-fd93e59d-e9a2-4e9d-b1fc-1e663887aba8.png)
+
+![CV-Mediapipe-5-1](https://user-images.githubusercontent.com/53612189/173199181-52414af4-1682-4f9e-b8c1-d41bf8ad3aef.png)
